@@ -2896,6 +2896,24 @@
               "status": "current",
               "enabled": false,
               "source_url": "https://www.apple.com/shop/product/MJJW4LS/A"
+            },
+            {
+              "name": "Apple Watch Series 12 42mm Titanium natural red GPS + Cellular",
+              "part_number": "MLH34LS/A",
+              "storage": null,
+              "color": "natural red",
+              "status": "current",
+              "enabled": false,
+              "source_url": "https://www.apple.com/shop/product/MLH34LS/A"
+            },
+            {
+              "name": "Apple Watch Series 12 46mm Titanium natural red GPS + Cellular",
+              "part_number": "MLH54LS/A",
+              "storage": null,
+              "color": "natural red",
+              "status": "current",
+              "enabled": false,
+              "source_url": "https://www.apple.com/shop/product/MLH54LS/A"
             }
           ]
         },
@@ -3001,6 +3019,15 @@
               "status": "current",
               "enabled": false,
               "source_url": "https://www.apple.com/shop/product/MHWP4AM/A"
+            },
+            {
+              "name": "AirPods Max 2 - Silver (RED)",
+              "part_number": "MKU14AM/A",
+              "storage": null,
+              "color": "Silver",
+              "status": "current",
+              "enabled": false,
+              "source_url": "https://www.apple.com/shop/product/MKU14AM/A"
             }
           ]
         },
